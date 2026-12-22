@@ -5,6 +5,6 @@ A collection of small programs written while learning the fundamentals of C prog
 A command line calculator that performs basic arithmetic operations ('+', '-', '/', '*') by returning a function pointer to the operation chosen by the user.
 
 **Key concepts:
-*Function returning function pointer.
-*Switch statements or if else if loop for menu handling.
+* Function returning function pointer.
+* Switch statements or if else if loop for menu handling.
 * Error handling (NULL, division by zero and standard exit status codes.
