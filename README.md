@@ -15,3 +15,11 @@ A program that check is the weather is freezing or not depending on the scale an
 **Key concepts:
 * Callback function, a pointer function that get called by another function.
 * Booleans, if and if else statements.
+
+### 3. Functions returning more values:
+Two ways of making a function return more than one value, passing arrays as arguments or returning them from functions.
+
+**Key concepts:
+* How to make a function return more than one value.
+* Working with arrays in functions.
+* The use of 'static'.
